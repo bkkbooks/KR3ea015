@@ -1,0 +1,950 @@
+canonical_identifier: bkk:krp/KR3ea015/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ea015/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 素問要旨論
+  identifiers:
+    krp: KR3ea015
+  tags:
+    kr-categories: KR3ea
+    tls-dates: dat04380
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ea015.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ea015_000-jc.yaml, hash: 'sha256:49b2b1739c3dfe893ebcf3954865f1eb78b528d30c1fe25eeca97940fe54b9cc'}
+  - {seq: 1, filename: KR3ea015_001-jc.yaml, hash: 'sha256:bcc298c67f4817bd194abec8ccf39074c9ab4e07d6e25af57209607bc239b36d'}
+  - {seq: 2, filename: KR3ea015_002-jc.yaml, hash: 'sha256:b1c8c0b4f3f91090a12e184fb25fe65c5c231f034f7832824ce061f93adde195'}
+  - {seq: 3, filename: KR3ea015_003-jc.yaml, hash: 'sha256:e091790c7ab0ac5365d19a931507dbcbca928e9f4a050e17719d47d3692987d1'}
+  - {seq: 4, filename: KR3ea015_004-jc.yaml, hash: 'sha256:c1119bcedba207c11587fc01c17db838a3df98701de35c746ffcf7c3ad2838d1'}
+  - {seq: 5, filename: KR3ea015_005-jc.yaml, hash: 'sha256:5df8a8757198cbe74a1c8330eca9ff5c3ba937fc1121bdc26284d3330bea902c'}
+  - {seq: 6, filename: KR3ea015_006-jc.yaml, hash: 'sha256:f3923c87993b01413cd56c052dd1d164a47dbeed7fb43d243f4372783dbb2908'}
+  - {seq: 7, filename: KR3ea015_007-jc.yaml, hash: 'sha256:1a4b0fa726d12b0c7e7dba08ec4210eb62803e3062b8dc36fe5d3f1e8ed29e6f'}
+  - {seq: 8, filename: KR3ea015_008-jc.yaml, hash: 'sha256:e2f33e8de72fdcac35111e9c9204ddf9314c60b6dd45501644f7b2becd898233'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ea015_000-jc.markers.yaml, hash: 'sha256:698c324ce52fcc27db144e2427b8985d8a91b1530a3ee205e4593e9e9d710615'}
+  - {seq: 1, role: markers, filename: assets/KR3ea015_001-jc.markers.yaml, hash: 'sha256:ffff2047bcc8223c8acb41466807a535c7f0004d72b40df257e085b543e6ab41'}
+  - {seq: 2, role: markers, filename: assets/KR3ea015_002-jc.markers.yaml, hash: 'sha256:737251c959e3899658365c75ee7496ea7e38db4332793bc435f7b92430ff7bac'}
+  - {seq: 3, role: markers, filename: assets/KR3ea015_003-jc.markers.yaml, hash: 'sha256:69766a753241fd580189a5996f4fad62da20645d7a6f4f111559ba7f2f365ce2'}
+  - {seq: 4, role: markers, filename: assets/KR3ea015_004-jc.markers.yaml, hash: 'sha256:ece3d7d18e3d81a1d72357edde6408e851beff7c0047da37fb220eab57315db9'}
+  - {seq: 5, role: markers, filename: assets/KR3ea015_005-jc.markers.yaml, hash: 'sha256:dc80f997d674595e0a7e8fb6d619a012d8f870bb53ba14c1977ee0ce89cf6519'}
+  - {seq: 6, role: markers, filename: assets/KR3ea015_006-jc.markers.yaml, hash: 'sha256:9128bb24ae868aeac092ed2a5e4d470c61bc30be73359e8f0b8d43b337eaf1c2'}
+  - {seq: 7, role: markers, filename: assets/KR3ea015_007-jc.markers.yaml, hash: 'sha256:24ba4ca74dba96525c52c8b2376c0aa1d2e0bc8dabea377ec0ab7aea7f9fc9a8'}
+  - {seq: 8, role: markers, filename: assets/KR3ea015_008-jc.markers.yaml, hash: 'sha256:96e0a7d0c066e6c533bbb60e0340a308964b1ea018fde0fd6b886e1a0976e5f4'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ea015_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 528
+  label: 自序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ea015_jc_000-d3.h1s1
+    span:
+    - front
+    - 528
+    - 1123
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.h1s1
+    span:
+    - body
+    - 0
+    - 4321
+  label: 卷第一
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4d2
+    span:
+    - body
+    - 3
+    - 4321
+  label: 彰釋玄機篇第一新添
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d6
+    span:
+    - body
+    - 359
+    - 1220
+  label: 五行生成數舊經
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d7
+    span:
+    - body
+    - 1220
+    - 1373
+  label: 五運所生
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d8
+    span:
+    - body
+    - 1373
+    - 1433
+  label: 客運
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d9
+    span:
+    - body
+    - 1433
+    - 1509
+  label: 主運
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d10
+    span:
+    - body
+    - 1509
+    - 1564
+  label: 太少運
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d11
+    span:
+    - body
+    - 1564
+    - 1715
+  label: 五音
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d12
+    span:
+    - body
+    - 1715
+    - 1776
+  label: 客運太少法
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d13
+    span:
+    - body
+    - 1776
+    - 2594
+  label: 主運太少法
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d14
+    span:
+    - body
+    - 2594
+    - 3242
+  label: 五天之氣新添
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d15
+    span:
+    - body
+    - 3242
+    - 3426
+  label: 求五運邪正二化新添
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d16
+    span:
+    - body
+    - 3426
+    - 3647
+  label: 求天運來時法新添
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d17
+    span:
+    - body
+    - 3647
+    - 3949
+  label: 求五運交司日法
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d18
+    span:
+    - body
+    - 3949
+    - 4096
+  label: 求五運交司日時法新添
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d19
+    span:
+    - body
+    - 4096
+    - 4119
+  label: 求二之運
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d20
+    span:
+    - body
+    - 4119
+    - 4148
+  label: 求次之運
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ea015_jc_001-d4.d2d21
+    span:
+    - body
+    - 4148
+    - 4321
+  label: 求法斂加時
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.h1s1
+    span:
+    - body
+    - 0
+    - 9215
+  label: 卷第二
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5d2
+    span:
+    - body
+    - 3
+    - 9215
+  label: 五行司化篇第二
+  type: section
+  level: 2
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d4
+    span:
+    - body
+    - 217
+    - 362
+  label: 求六氣司天
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d5
+    span:
+    - body
+    - 362
+    - 556
+  label: 求司天司地法
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d6
+    span:
+    - body
+    - 556
+    - 680
+  label: 六氣司天司地新添
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d7
+    span:
+    - body
+    - 680
+    - 2084
+  label: 推天符歲會太一天符法
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d8
+    span:
+    - body
+    - 2084
+    - 4242
+  label: 推大小差郁復
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d9
+    span:
+    - body
+    - 4242
+    - 4284
+  label: 六氣六位新添
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d10
+    span:
+    - body
+    - 4284
+    - 4431
+  label: 六氣正化對化
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d11
+    span:
+    - body
+    - 4431
+    - 4669
+  label: 六氣主交
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d12
+    span:
+    - body
+    - 4669
+    - 4744
+  label: 六氣客交
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d13
+    span:
+    - body
+    - 4744
+    - 4949
+  label: 求大寒交司日法新添
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d14
+    span:
+    - body
+    - 4949
+    - 5005
+  label: 求司天司地日交司
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d15
+    span:
+    - body
+    - 5005
+    - 5103
+  label: 求司天逐年客氣
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d16
+    span:
+    - body
+    - 5103
+    - 5272
+  label: 入宮法
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d17
+    span:
+    - body
+    - 5272
+    - 5522
+  label: 四六天交時刻法
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d18
+    span:
+    - body
+    - 5522
+    - 5718
+  label: 求癸丑年交次氣法少陰君火之分
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d19
+    span:
+    - body
+    - 5718
+    - 5838
+  label: 求三之氣少陽相火之分
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d20
+    span:
+    - body
+    - 5838
+    - 5947
+  label: 求四之氣太陰濕土之分
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d21
+    span:
+    - body
+    - 5947
+    - 6041
+  label: 求五之氣陽明燥金之分
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d22
+    span:
+    - body
+    - 6041
+    - 6226
+  label: 求終之氣太陽寒水之分
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d23
+    span:
+    - body
+    - 6226
+    - 6261
+  label: 求六氣交客氣日辰法
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d24
+    span:
+    - body
+    - 6261
+    - 6368
+  label: 求二之氣
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d25
+    span:
+    - body
+    - 6368
+    - 6437
+  label: 求三之氣
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d26
+    span:
+    - body
+    - 6437
+    - 6485
+  label: 求四之氣
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d27
+    span:
+    - body
+    - 6485
+    - 6521
+  label: 求五之氣
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d28
+    span:
+    - body
+    - 6521
+    - 6558
+  label: 求六之氣
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d29
+    span:
+    - body
+    - 6558
+    - 7234
+  label: 求九宮分野舊經
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d30
+    span:
+    - body
+    - 7234
+    - 9111
+  label: 九宮分野
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d31
+    span:
+    - body
+    - 9111
+    - 9159
+  label: 月建新添
+  type: section
+  level: 3
+- ref:
+    seq: 2
+    marker_id: KR3ea015_jc_002-d5.d2d32
+    span:
+    - body
+    - 9159
+    - 9215
+  label: 日建
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.h1s1
+    span:
+    - body
+    - 0
+    - 11984
+  label: 卷第三
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6d2
+    span:
+    - body
+    - 3
+    - 11984
+  label: 六氣變用篇第三舊經
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d108
+    span:
+    - body
+    - 3572
+    - 4221
+  label: 三陰三陽表裡十二經新添
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d109
+    span:
+    - body
+    - 4221
+    - 5211
+  label: 論標本
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d110
+    span:
+    - body
+    - 5211
+    - 5267
+  label: 傳病
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d111
+    span:
+    - body
+    - 5267
+    - 5344
+  label: 傳病法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d112
+    span:
+    - body
+    - 5344
+    - 5432
+  label: 分五行王相
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d113
+    span:
+    - body
+    - 5432
+    - 5468
+  label: 天符
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d114
+    span:
+    - body
+    - 5468
+    - 5504
+  label: 歲會
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d115
+    span:
+    - body
+    - 5504
+    - 5555
+  label: 太一天符
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d116
+    span:
+    - body
+    - 5555
+    - 5629
+  label: 分司天司地司人
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d117
+    span:
+    - body
+    - 5629
+    - 6540
+  label: 分四時傷寒病傳證候法
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d118
+    span:
+    - body
+    - 6540
+    - 6679
+  label: 五臟病證新添
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d119
+    span:
+    - body
+    - 6679
+    - 6855
+  label: 推三陰三陽病證歌
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d120
+    span:
+    - body
+    - 6855
+    - 7638
+  label: 求癸丑年七十二候新添
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d121
+    span:
+    - body
+    - 7638
+    - 8267
+  label: 求月周天法舊經
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d122
+    span:
+    - body
+    - 8267
+    - 9750
+  label: 太陽早晚出入新添
+  type: section
+  level: 3
+- ref:
+    seq: 3
+    marker_id: KR3ea015_jc_003-d6.d2d123
+    span:
+    - body
+    - 9750
+    - 11984
+  label: 五行傍通新添
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea015_jc_004-d7.h1s1
+    span:
+    - body
+    - 0
+    - 4490
+  label: 卷第四
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR3ea015_jc_004-d7d2
+    span:
+    - body
+    - 3
+    - 1532
+  label: 抑怫鬱發篇第四
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ea015_jc_004-d7d3
+    span:
+    - body
+    - 1532
+    - 4490
+  label: 元相勝復篇第五舊經
+  type: section
+  level: 2
+- ref:
+    seq: 4
+    marker_id: KR3ea015_jc_004-d7.d3d4
+    span:
+    - body
+    - 1985
+    - 2960
+  label: 六氣所勝用藥
+  type: section
+  level: 3
+- ref:
+    seq: 4
+    marker_id: KR3ea015_jc_004-d7.d3d5
+    span:
+    - body
+    - 2960
+    - 4490
+  label: 六氣所復用藥
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea015_jc_005-d8.h1s1
+    span:
+    - body
+    - 0
+    - 9741
+  label: 卷第五
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR3ea015_jc_005-d8d2
+    span:
+    - body
+    - 3
+    - 9741
+  label: 六步氣候變用篇第六
+  type: section
+  level: 2
+- ref:
+    seq: 5
+    marker_id: KR3ea015_jc_005-d8.d2d4
+    span:
+    - body
+    - 228
+    - 1131
+  label: 六氣六化為病
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea015_jc_005-d8.d2d5
+    span:
+    - body
+    - 1131
+    - 1205
+  label: 六氣施用
+  type: section
+  level: 3
+- ref:
+    seq: 5
+    marker_id: KR3ea015_jc_005-d8.d2d6
+    span:
+    - body
+    - 1205
+    - 9741
+  label: 所在傍通
+  type: section
+  level: 3
+- ref:
+    seq: 6
+    marker_id: KR3ea015_jc_006-d9.h1s1
+    span:
+    - body
+    - 0
+    - 7327
+  label: 卷第六
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR3ea015_jc_006-d9d2
+    span:
+    - body
+    - 3
+    - 7327
+  label: 通明形氣篇第七
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ea015_jc_007-d10.h1s1
+    span:
+    - body
+    - 0
+    - 7114
+  label: 卷第七
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR3ea015_jc_007-d10d2
+    span:
+    - body
+    - 3
+    - 7114
+  label: 法明標本篇第八
+  type: section
+  level: 2
+- ref:
+    seq: 7
+    marker_id: KR3ea015_jc_007-d10.d2d4
+    span:
+    - body
+    - 318
+    - 1278
+  label: 十二經本病
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea015_jc_007-d10.d2d5
+    span:
+    - body
+    - 1278
+    - 1903
+  label: 五邪生病
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea015_jc_007-d10.d2d6
+    span:
+    - body
+    - 1903
+    - 1955
+  label: 五運本病
+  type: section
+  level: 3
+- ref:
+    seq: 7
+    marker_id: KR3ea015_jc_007-d10.d2d7
+    span:
+    - body
+    - 1955
+    - 7114
+  label: 六氣本病
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea015_jc_008-d11.h1s1
+    span:
+    - body
+    - 0
+    - 6102
+  label: 卷第八
+  type: section
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR3ea015_jc_008-d11d2
+    span:
+    - body
+    - 3
+    - 6102
+  label: 守正防危篇第九
+  type: section
+  level: 2
+- ref:
+    seq: 8
+    marker_id: KR3ea015_jc_008-d11.d2d16
+    span:
+    - body
+    - 1512
+    - 1855
+  label: 補瀉生脈法新添
+  type: section
+  level: 3
+- ref:
+    seq: 8
+    marker_id: KR3ea015_jc_008-d11.d2d17
+    span:
+    - body
+    - 1855
+    - 6102
+  label: 用藥食法舊經
+  type: section
+  level: 3
+hash: sha256:1a95711fd4fc49f2d2d02cd4a2fb04454bcc619849f3fa4a2d60176a9eaf8411
