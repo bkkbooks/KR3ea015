@@ -213,7 +213,6 @@ markers:
   - {type: 'tls:seg', offset: 534, content: '', id: KR3ea015_jc_000-d3.p2s2}
   - {type: punctuation, offset: 538, content: ，, id: KR3ea015_jc_000-bkkpn102}
   - {type: 'tls:seg', offset: 538, content: '', id: KR3ea015_jc_000-d3.p2s3}
-  - {type: substitution, offset: 539, original: 群, replacement: 群, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4365}}
   - {type: punctuation, offset: 546, content: ，, id: KR3ea015_jc_000-bkkpn103}
   - {type: 'tls:seg', offset: 546, content: '', id: KR3ea015_jc_000-d3.p2s4}
   - {type: punctuation, offset: 554, content: 。, id: KR3ea015_jc_000-bkkpn104}
@@ -455,8 +454,6 @@ markers:
   - {type: 'tls:seg', offset: 995, content: '', id: KR3ea015_jc_000-d3.p8s10}
   - {type: punctuation, offset: 1005, content: 。, id: KR3ea015_jc_000-bkkpn240}
   - {type: 'tls:seg', offset: 1005, content: '', id: KR3ea015_jc_000-d3.p8s11}
-  - {type: substitution, offset: 1006, original: 啟, replacement: 啓, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0402}}
-  - {type: substitution, offset: 1010, original: 註, replacement: 注, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0597}}
   - {type: punctuation, offset: 1011, content: ，, id: KR3ea015_jc_000-bkkpn241}
   - {type: 'tls:seg', offset: 1011, content: '', id: KR3ea015_jc_000-d3.p8s12}
   - {type: punctuation, offset: 1015, content: ，, id: KR3ea015_jc_000-bkkpn242}
@@ -514,4 +511,4 @@ markers:
   - {type: xml-element, offset: 1123, content: '', id: KR3ea015_jc_000-d3p12_end, name: p, role: close, attrs: {'xml:id': KR3ea015_jc_000-d3p12}}
   body: []
   back: []
-hash: sha256:10ac7c7e9cbf7cfd65089e6c4086892bb89c58e72003f430fafeb02214622efe
+hash: sha256:1b995b5a5f75258e507f4a35476e206148b1517d1d4750eabaaafaeea8d15d43

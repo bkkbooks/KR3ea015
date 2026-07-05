@@ -763,7 +763,6 @@ markers:
   - {type: 'tls:seg', offset: 1844, content: '', id: KR3ea015_jc_002-d5.d2.d7.p24s34}
   - {type: punctuation, offset: 1850, content: ，, id: KR3ea015_jc_002-bkkpn366}
   - {type: 'tls:seg', offset: 1850, content: '', id: KR3ea015_jc_002-d5.d2.d7.p24s35}
-  - {type: substitution, offset: 1852, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
   - {type: punctuation, offset: 1854, content: ，, id: KR3ea015_jc_002-bkkpn367}
   - {type: 'tls:seg', offset: 1854, content: '', id: KR3ea015_jc_002-d5.d2.d7.p24s36}
   - {type: punctuation, offset: 1857, content: 。, id: KR3ea015_jc_002-bkkpn368}
@@ -786,7 +785,6 @@ markers:
   - {type: 'tls:seg', offset: 1892, content: '', id: KR3ea015_jc_002-d5.d2.d7.p24s45}
   - {type: punctuation, offset: 1896, content: ，, id: KR3ea015_jc_002-bkkpn377}
   - {type: 'tls:seg', offset: 1896, content: '', id: KR3ea015_jc_002-d5.d2.d7.p24s46}
-  - {type: substitution, offset: 1898, original: 絕, replacement: 絶, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4557}}
   - {type: punctuation, offset: 1901, content: 。, id: KR3ea015_jc_002-bkkpn378}
   - {type: 'tls:seg', offset: 1901, content: '', id: KR3ea015_jc_002-d5.d2.d7.p24s47}
   - {type: punctuation, offset: 1910, content: ，, id: KR3ea015_jc_002-bkkpn379}
@@ -799,7 +797,6 @@ markers:
   - {type: 'tls:seg', offset: 1923, content: '', id: KR3ea015_jc_002-d5.d2.d7.p24s51}
   - {type: punctuation, offset: 1929, content: ，, id: KR3ea015_jc_002-bkkpn383}
   - {type: 'tls:seg', offset: 1929, content: '', id: KR3ea015_jc_002-d5.d2.d7.p24s52}
-  - {type: substitution, offset: 1934, original: 勁, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3912}}
   - {type: punctuation, offset: 1936, content: ，, id: KR3ea015_jc_002-bkkpn384}
   - {type: 'tls:seg', offset: 1936, content: '', id: KR3ea015_jc_002-d5.d2.d7.p24s53}
   - {type: punctuation, offset: 1941, content: 。, id: KR3ea015_jc_002-bkkpn385}
@@ -832,7 +829,6 @@ markers:
   - {type: 'tls:seg', offset: 2006, content: '', id: KR3ea015_jc_002-d5.d2.d7.p24s67}
   - {type: punctuation, offset: 2010, content: ，, id: KR3ea015_jc_002-bkkpn399}
   - {type: 'tls:seg', offset: 2010, content: '', id: KR3ea015_jc_002-d5.d2.d7.p24s68}
-  - {type: substitution, offset: 2012, original: 勁, replacement: 徑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3912}}
   - {type: punctuation, offset: 2014, content: ，, id: KR3ea015_jc_002-bkkpn400}
   - {type: 'tls:seg', offset: 2014, content: '', id: KR3ea015_jc_002-d5.d2.d7.p24s69}
   - {type: punctuation, offset: 2018, content: ，, id: KR3ea015_jc_002-bkkpn401}
@@ -2021,7 +2017,6 @@ markers:
   - {type: 'tls:seg', offset: 4724, content: '', id: KR3ea015_jc_002-d5.d2.d12.p4s19}
   - {type: punctuation, offset: 4729, content: ，, id: KR3ea015_jc_002-bkkpn987}
   - {type: 'tls:seg', offset: 4729, content: '', id: KR3ea015_jc_002-d5.d2.d12.p4s20}
-  - {type: substitution, offset: 4732, original: 累, replacement: 纍, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4527}}
   - {type: punctuation, offset: 4735, content: ，, id: KR3ea015_jc_002-bkkpn988}
   - {type: 'tls:seg', offset: 4735, content: '', id: KR3ea015_jc_002-d5.d2.d12.p4s21}
   - {type: punctuation, offset: 4744, content: 。, id: KR3ea015_jc_002-bkkpn989}
@@ -3819,4 +3814,4 @@ markers:
   - {type: punctuation, offset: 9215, content: 。, id: KR3ea015_jc_002-bkkpn1872}
   - {type: xml-element, offset: 9215, content: '', id: KR3ea015_jc_002-d5.d2.d32p4_end, name: p, role: close, attrs: {'xml:id': KR3ea015_jc_002-d5.d2.d32p4}}
   back: []
-hash: sha256:738c77ea0f343f4087e528e8efb42b7c9f074178ce183dabb88342116b1decd9
+hash: sha256:dc090b2f23e326344e11a0cb0aba18251abd70483fa2a46f780340cf1f9e70e8
