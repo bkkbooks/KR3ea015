@@ -865,6 +865,7 @@ markers:
   - {type: xml-element, offset: 1708, content: '', id: KR3ea015_jc_007-d10.d2.d5p4, name: p, role: open, attrs: {'xml:id': KR3ea015_jc_007-d10.d2.d5p4}}
   - {type: 'tls:seg', offset: 1708, content: '', id: KR3ea015_jc_007-d10.d2.d5.p4s1}
   - {type: punctuation, offset: 1708, content: (, id: KR3ea015_jc_007-bkkpn413}
+  - {type: voice, offset: 1708, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 1710, content: ), id: KR3ea015_jc_007-bkkpn414}
   - {type: punctuation, offset: 1716, content: ，, id: KR3ea015_jc_007-bkkpn415}
   - {type: 'tls:seg', offset: 1716, content: '', id: KR3ea015_jc_007-d10.d2.d5.p4s2}
@@ -1120,6 +1121,7 @@ markers:
   - {type: xml-element, offset: 2196, content: '', id: KR3ea015_jc_007-d10.d2.d7p4, name: p, role: open, attrs: {'xml:id': KR3ea015_jc_007-d10.d2.d7p4}}
   - {type: 'tls:seg', offset: 2196, content: '', id: KR3ea015_jc_007-d10.d2.d7.p4s1}
   - {type: punctuation, offset: 2196, content: (, id: KR3ea015_jc_007-bkkpn536}
+  - {type: voice, offset: 2196, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 2198, content: ), id: KR3ea015_jc_007-bkkpn537}
   - {type: punctuation, offset: 2202, content: ，, id: KR3ea015_jc_007-bkkpn538}
   - {type: 'tls:seg', offset: 2202, content: '', id: KR3ea015_jc_007-d10.d2.d7.p4s2}
@@ -1280,6 +1282,7 @@ markers:
   - {type: xml-element, offset: 2557, content: '', id: KR3ea015_jc_007-d10.d2.d7p6, name: p, role: open, attrs: {'xml:id': KR3ea015_jc_007-d10.d2.d7p6}}
   - {type: 'tls:seg', offset: 2557, content: '', id: KR3ea015_jc_007-d10.d2.d7.p6s1}
   - {type: punctuation, offset: 2557, content: (, id: KR3ea015_jc_007-bkkpn618}
+  - {type: voice, offset: 2557, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 2559, content: ), id: KR3ea015_jc_007-bkkpn619}
   - {type: punctuation, offset: 2563, content: ，, id: KR3ea015_jc_007-bkkpn620}
   - {type: 'tls:seg', offset: 2563, content: '', id: KR3ea015_jc_007-d10.d2.d7.p6s2}
@@ -3094,4 +3097,4 @@ markers:
   - {type: punctuation, offset: 7114, content: ！, id: KR3ea015_jc_007-bkkpn1517}
   - {type: xml-element, offset: 7114, content: '', id: KR3ea015_jc_007-d10.d2.d7p22_end, name: p, role: close, attrs: {'xml:id': KR3ea015_jc_007-d10.d2.d7p22}}
   back: []
-hash: sha256:d835ca0c7c9fc11af921461a1e4e05026d0c5df4535618e18e84a904d26e0fac
+hash: sha256:dfeccd169cf4a963fa3b25cd101a55d8737e4d4bf3c00db550a871cb3ca3ef6f
