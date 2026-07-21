@@ -17,7 +17,7 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ea015_000.yaml, hash: 'sha256:9c2671c29d2c0f37a7320ede4f04ea9155610fb711e90cd8c9d6d2ca37984e7e'}
+  - {seq: 0, filename: KR3ea015_000.yaml, hash: 'sha256:106a5c8ecf2b1907dad81137bb86ad6518a9d88947417b576736fe418cf905ea'}
   - {seq: 1, filename: KR3ea015_001.yaml, hash: 'sha256:4753c4027fcba19cfe39f0aa6aa5a166a8e7cc2f981e5a678895319fd983aad4'}
   - {seq: 2, filename: KR3ea015_002.yaml, hash: 'sha256:0b2a65a0fc580eb6381c80e1d7323cffa581e4a302f32cdd91d0929c6aca43e6'}
   - {seq: 3, filename: KR3ea015_003.yaml, hash: 'sha256:6152f29f6c160d5524543d17c7464b50f87f9780c90e88244e5bb7ad8b677da0'}
@@ -27,7 +27,7 @@ assets:
   - {seq: 7, filename: KR3ea015_007.yaml, hash: 'sha256:d6e57214bae511ea9f80ccf550285ca5313041b61549cc393447044408afa9c0'}
   - {seq: 8, filename: KR3ea015_008.yaml, hash: 'sha256:b60814e49189d64fc47ae96c940d0628b6f75673473457db366f6af4086fc81a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ea015_000.markers.yaml, hash: 'sha256:e7f713f6abd62c95cd3608989294c3f82360a6fcb6458cdb3a1531e0619ebccd'}
+  - {seq: 0, role: markers, filename: assets/KR3ea015_000.markers.yaml, hash: 'sha256:6ed4d472914985f6d0074bd5b0102dc4ab977e82887ff8e499dd9c4778e43433'}
   - {seq: 1, role: markers, filename: assets/KR3ea015_001.markers.yaml, hash: 'sha256:77b96549cb7151f364fd04387174a99cfb25b26ec003311ee3d7682fcfc8a934'}
   - {seq: 2, role: markers, filename: assets/KR3ea015_002.markers.yaml, hash: 'sha256:a4664cab61c67dd461561f101d87e246315386168701d08f2608c7e678227aff'}
   - {seq: 3, role: markers, filename: assets/KR3ea015_003.markers.yaml, hash: 'sha256:2f6860c1ee967d3b65f1d91dcee0ff81b1df8cd8e1b05f51325f39e28f5c3636'}
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ea015_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 528
   label: 自序
@@ -51,7 +51,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ea015_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 528
     - 1123
   label: 序
@@ -947,7 +947,7 @@ table_of_contents:
   label: 用藥食法舊經
   type: section
   level: 3
-hash: sha256:b70a63cd00a91c95c95f3440b9067e57e0505db345c82043bf5d38cfb2da7b02
+hash: sha256:c65a038afe9673aede5aa30c535814492431dbd8fa939b0347569cd4b926cb72
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
